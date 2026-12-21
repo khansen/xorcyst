@@ -6249,7 +6249,7 @@ FILE *open_included_file(const char *filename, int quoted_form, char **path_out,
         /* Absolute path */
         fp = dependencies_open(filename, "rt", role);
         if (fp) {
-            char *lastslash = strrchr(filename, '/');
+            const char *lastslash = strrchr(filename, '/');
             int len = lastslash - filename;
             assert(len > 0);
             path = (char *)malloc(len + 1);
@@ -6395,7 +6395,7 @@ int yybegin(const char *filename, int swap_parens, int ignore_case)
     if (fp) {
         /* Figure out path */
         char *path;
-        char *lastslash = strrchr(filename, '/');
+        const char *lastslash = strrchr(filename, '/');
         if (filename[0] != '/') {
             /* Not absolute */
             if (lastslash) {

@@ -1116,7 +1116,7 @@ parse_arguments (int argc, char **argv)
  */
 static void change_extension(const char *infile, const char *ext, char *outfile, size_t outfile_size)
 {
-    char *p;
+    const char *p;
     /* Find the last dot. */
     p = strrchr(infile, '.');
     if (p == NULL) {
