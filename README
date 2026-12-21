@@ -1,6 +1,13 @@
 The XORcyst is a set of tools for 6502 software development: the `xasm`
-assembler and `xlnk` linker. This source tree targets version 2.1.0.
+assembler and `xlnk` linker. This source tree targets version 2.1.1.
 Run `xasm --version` or `xlnk --version` to identify an installed build.
+
+Version 2.1.1
+-------------
+
+The assembler now builds with GCC 15 in its default C23 mode on Ubuntu
+26.04, including builds that treat warnings as errors. Assembly syntax,
+object formats and command-line options are unchanged.
 
 Version 2.1.0
 -------------
@@ -322,7 +329,7 @@ To prepare and validate a source archive (including tests and feature specs):
     ./configure --disable-maintainer-mode
     make distcheck
 
-This produces `xorcyst-1.9.12.tar.gz`. No parser or scanner regeneration is
+This produces `xorcyst-2.1.1.tar.gz`. No parser or scanner regeneration is
 needed to build the archive. The installation checks use a temporary prefix;
 they do not replace the system installation.
 
