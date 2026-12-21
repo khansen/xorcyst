@@ -1,3 +1,10 @@
+Version 2.1.1
+
+- Preserve const qualifiers when searching filenames in the scanner and
+  assembler. This fixes builds with GCC 15 and -Werror on Ubuntu 26.04.
+- Run regression, source archive and installation tests on Ubuntu 26.04
+  alongside Ubuntu 24.04 and macOS.
+
 Version 2.1.0:
 
 - Add opt-in --source-model=FILE and the asm-edit-v1 profile: lossless input
